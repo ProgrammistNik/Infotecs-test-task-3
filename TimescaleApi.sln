@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimescaleApi", "TimescaleApi\TimescaleApi.csproj", "{F59E30D9-6794-4BA2-8F71-E21A2B895D5D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimescaleApi.Tests", "TimescaleApi.Tests\TimescaleApi.Tests.csproj", "{5876C997-83D0-4DA6-96D0-97C58AE4204B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimescaleApi.IntegrationTests", "TimescaleApi.IntegrationTests\TimescaleApi.IntegrationTests.csproj", "{D0C28A4A-7AC2-4208-B238-C1F317D7F1C1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F59E30D9-6794-4BA2-8F71-E21A2B895D5D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F59E30D9-6794-4BA2-8F71-E21A2B895D5D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F59E30D9-6794-4BA2-8F71-E21A2B895D5D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F59E30D9-6794-4BA2-8F71-E21A2B895D5D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5876C997-83D0-4DA6-96D0-97C58AE4204B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5876C997-83D0-4DA6-96D0-97C58AE4204B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5876C997-83D0-4DA6-96D0-97C58AE4204B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5876C997-83D0-4DA6-96D0-97C58AE4204B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0C28A4A-7AC2-4208-B238-C1F317D7F1C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0C28A4A-7AC2-4208-B238-C1F317D7F1C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0C28A4A-7AC2-4208-B238-C1F317D7F1C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0C28A4A-7AC2-4208-B238-C1F317D7F1C1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
